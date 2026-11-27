@@ -1,13 +1,8 @@
 {
  "name": "The Fort Hamilton School - Events",
  "source": "https://www.psis104.com/apps/events/ical/?id=0",
- "fetchedAt": "2026-11-18T16:25:12Z",
+ "fetchedAt": "2026-11-27T17:26:21Z",
  "events": [
-  {
-   "date": "2025-11-27",
-   "title": "Schools Closed",
-   "kind": "closed"
-  },
   {
    "date": "2025-11-28",
    "title": "Schools Closed",
