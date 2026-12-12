@@ -1,13 +1,8 @@
 {
  "name": "The Fort Hamilton School - Events",
  "source": "https://www.psis104.com/apps/events/ical/?id=0",
- "fetchedAt": "2026-12-08T19:29:29Z",
+ "fetchedAt": "2026-12-12T00:26:52Z",
  "events": [
-  {
-   "date": "2025-12-11",
-   "title": "PTA Holiday Boutique Main Bldg Students",
-   "kind": "event"
-  },
   {
    "date": "2025-12-12",
    "title": "Middle School Application Closes",
