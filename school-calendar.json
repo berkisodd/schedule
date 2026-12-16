@@ -1,14 +1,8 @@
 {
  "name": "The Fort Hamilton School - Events",
  "source": "https://www.psis104.com/apps/events/ical/?id=0",
- "fetchedAt": "2026-12-16T02:55:30Z",
+ "fetchedAt": "2026-12-16T17:56:14Z",
  "events": [
-  {
-   "date": "2025-12-16",
-   "title": "Kindergarten Open House",
-   "kind": "event",
-   "time": "08:30"
-  },
   {
    "date": "2025-12-18",
    "title": "Holiday Plate Making",
